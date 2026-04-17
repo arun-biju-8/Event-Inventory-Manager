@@ -1,0 +1,287 @@
+.about-card {
+    background: #ffffff;
+    padding: 28px 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 26px rgba(16,24,40,0.06);
+    border: 1px solid #e6eaf2;
+    margin-top: 25px;
+
+    animation: fadeIn 0.5s ease-out;
+}
+
+.about-card h2 {
+    margin-top: 25px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.about-card p,
+.about-card li {
+    font-size: 15px;
+    color: #43526c;
+    line-height: 1.55;
+}
+
+.about-card ul {
+    padding-left: 20px;
+}
+
+
+
+
+
+/* --------------------------------------------------------- */
+/* Enhanced Hero Section                                     */
+/* --------------------------------------------------------- */
+
+.enhanced-hero {
+    background: linear-gradient(135deg, #f8fafc 0%, #eef3fb 100%);
+    padding: 40px 30px;
+    border-radius: 14px;
+    text-align: center;
+    margin-bottom: 25px;
+
+    box-shadow: 0 12px 30px rgba(16,24,40,0.08);
+    border: 1px solid #e2e8f0;
+
+    animation: fadeIn 0.4s ease-out;
+}
+
+.hero-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+    opacity: 0.9;
+}
+
+.enhanced-hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.enhanced-hero .lead {
+    font-size: 15px;
+    color: #475569;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+
+img{
+    width: 80px;
+    height: 85px;
+}
+
+.navb-img{
+    width: 40px;
+    height: 40px;
+}
+
+
+.topbar {
+    background: rgba(15, 23, 42, 0.92);       /* Deep navy with transparency */
+    backdrop-filter: blur(6px);               /* Glassmorphism effect */
+    -webkit-backdrop-filter: blur(6px);
+
+    padding: 14px 26px;
+    border-radius: 10px;
+    margin-bottom: 26px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
+
+/* Left + Right link containers */
+.topbar .left-links,
+.topbar .right-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+/* Navbar links */
+.topbar a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+
+    padding: 6px 10px;
+    border-radius: 6px;
+
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Hover Effects */
+.topbar a:hover {
+    background: rgba(255, 255, 255, 0.09);
+    color: #ffffff;
+}
+
+/* Active link highlight */
+.topbar a.active {
+    background: #547aac;
+    color: white !important;
+    box-shadow: 0 4px 10px rgba(84, 122, 172, 0.45);
+}
+
+/* Brand Title (optional) */
+.topbar .brand {
+    font-size: 18px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-right: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* --------------------------------------------------------- */
+/* Responsive adjustments                                     */
+/* --------------------------------------------------------- */
+
+@media (max-width: 720px) {
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 18px;
+    }
+
+    .topbar .left-links,
+    .topbar .right-links {
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 10px;
+    }
+
+    .topbar a {
+        font-size: 13px;
+        padding: 6px 8px;
+    }
+}
+
+
+
+/* Main About Page Card */
+.about-card {
+    background: #ffffff;
+    padding: 28px 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 26px rgba(16,24,40,0.06);
+    border: 1px solid #e6eaf2;
+    margin-top: 25px;
+
+}
+
+.about-highlight {
+    background: linear-gradient(180deg, #ffffff, #fbfdff);
+    border: 1px dashed #d4e1f7;
+    padding: 22px 26px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+
+    text-align: center;     
+}
+
+/* Center the heading */
+.highlight-title {
+    font-size: 20px;
+    /* font-weight: 700; */
+    color: #0f172a;
+    margin-bottom: 10px;
+    text-align: center;   
+}
+
+/* Center paragraph text */
+.highlight-text {
+    font-size: 15px;
+    color: #475569;
+    /* line-height: 1.55; */
+    margin: 0 auto;
+    max-width: 650px;
+    text-align: center;  
+   
+}
+
+/* Center lists */
+.highlight-list {
+    list-style-position: inside;  
+    padding-left: 0;         
+    margin: 0 auto;
+    text-align: center;         
+}
+
+/* Center each list item */
+.highlight-list li {
+    font-size: 15px;
+    color: #43526c;
+    line-height: 1.6;
+    margin-bottom: 4px;
+    text-align: center;           
+}
+
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* --------------------------------------------------------- */
+/* FOOTER STYLING                                            */
+/* --------------------------------------------------------- */
+
+.stagekit-footer {
+    margin-top: 40px;
+    padding: 25px 18px;
+    background: #f1f5f9;
+    border-top: 1px solid #e2e8f0;
+    border-radius: 10px 10px 0 0;
+    text-align: center;
+    box-shadow: 0 -4px 12px rgba(15,23,42,0.06);
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.footer-content p {
+    font-size: 20px;
+    color: #475569;
+    margin: 4px 0;
+}
+
+.footer-line {
+    width: 60%;
+    margin: 16px auto;
+    border: none;
+    border-top: 1px solid #cbd5e1;
+}
+
+.footer-copy {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 8px;
+}
